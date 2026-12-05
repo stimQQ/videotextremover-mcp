@@ -1,0 +1,14 @@
+{
+  "name": "videotextremover",
+  "displayName": "VideoTextRemover.ai",
+  "version": "0.1.0",
+  "description": "Remove burned-in subtitles, captions and on-screen text from videos with AI, and download TikTok, Instagram, Pinterest and X videos, on your VideoTextRemover.ai account.",
+  "author": {
+    "name": "PIXLUME LLC",
+    "email": "support@videotextremover.ai",
+    "url": "https://videotextremover.ai"
+  },
+  "homepage": "https://videotextremover.ai/mcp",
+  "license": "MIT",
+  "keywords": ["video", "subtitles", "captions", "remove text", "tiktok", "instagram", "downloader"]
+}

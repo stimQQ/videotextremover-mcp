@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.stimQQ/videotextremover-mcp",
+  "title": "VideoTextRemover.ai MCP Server",
+  "description": "Remove burned-in subtitles, captions & on-screen text from videos with AI, and download clips.",
+  "version": "0.1.2",
+  "websiteUrl": "https://videotextremover.ai/mcp",
+  "repository": {
+    "url": "https://github.com/stimQQ/videotextremover-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "videotextremover-mcp",
+      "version": "0.1.2",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "VIDEOTEXTREMOVER_API_KEY",
+          "description": "Optional API key to authenticate without browser sign-in.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "VTR_DOWNLOAD_DIR",
+          "description": "Optional directory where downloads and results without a source folder are saved.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

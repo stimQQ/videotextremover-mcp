@@ -1,0 +1,17 @@
+{
+  "name": "videotextremover",
+  "description": "VideoTextRemover.ai for Claude Code: remove burned-in text from videos and download social videos.",
+  "owner": {
+    "name": "PIXLUME LLC",
+    "email": "support@videotextremover.ai"
+  },
+  "plugins": [
+    {
+      "name": "videotextremover",
+      "source": "./plugin",
+      "description": "Remove burned-in subtitles, captions and on-screen text from videos with AI, and download TikTok, Instagram, Pinterest and X videos.",
+      "version": "0.1.0",
+      "category": "media"
+    }
+  ]
+}

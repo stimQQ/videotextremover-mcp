@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "videotextremover": {
+      "command": "npx",
+      "args": ["-y", "videotextremover-mcp"]
+    }
+  }
+}
